@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased selection:bg-green-500/30 selection:text-green-200;
+  }
+
+  /* Custom scrollbar for military aesthetics */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0A0E17; /* Matches app background */
+    border-left: 1px solid #1f2937; /* gray-800 */
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #374151; /* gray-700 */
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #4b5563; /* gray-600 */
+  }
+}
